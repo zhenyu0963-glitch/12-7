@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小海魷魚羹｜便宜大碗、帥氣大氣的在地美味</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 頂部導覽列 -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="badge">小海</span>
+        <span class="brand-name">魷魚羹</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero">品牌故事</a>
+        <a href="#mood">老闆心情</a>
+        <a href="#menu">美味菜單</a>
+        <a href="#gallery">美食相簿</a>
+        <a href="#notice">用餐須知</a>
+        <a href="#location">交通資訊</a>
+      </nav>
+      <a href="tel:0903371612" class="btn btn-header">平日電話預約</a>
+    </div>
+  </header>
+
+  <!-- Hero 主視覺區塊 -->
+  <section id="hero" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-container">
+      <span class="tag">🔥 台中大里在地居民與學生首選</span>
+      <h1>便宜大碗、帥氣又大氣的在地美味！</h1>
+      <p class="hero-desc">
+        創辦人因大立光面試不佳未錄取，返鄉接手家族事業！憑著一股熱血與對食材的堅持，用最實在的份量與親民的價格煮出每一碗澎湃好滋味。
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">查看菜單與點餐試算</a>
+        <a href="tel:0903371612" class="btn btn-secondary">平日電話預約 (0903371612)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 老闆今日心情抽籤互動 -->
+  <div id="mood" class="container">
+    <div class="mood-box">
+      <div class="mood-header">
+        <span class="mood-badge">✨ 營業時間特別指南</span>
+        <h3 id="mood-title">老闆今日心情：🌟 爆棚熱血</h3>
+      </div>
+      <p id="mood-desc">老闆回想起面試大立光的遺憾，決定今天羹湯料加爆！開門營業中！</p>
+      <button id="draw-mood-btn" class="btn btn-primary">🎲 測測老闆今日心情</button>
+    </div>
+  </div>
+
+  <!-- 美味菜單 & 線上點餐試算區塊 -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>🍜 美味菜單 & 線上點餐試算</h2>
+        <p>便宜大碗銅板美食，選擇數量可即時試算總金額並複製點餐清單</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <img src="squid_soup.png" alt="魷魚羹" class="menu-img">
+          <div class="menu-card-body">
+            <div>
+              <div class="card-header">
+                <span class="card-title">魷魚羹 <span class="card-tag">招牌推薦</span></span>
+                <span class="price">$85</span>
+              </div>
+              <p>靈魂羹湯搭配 Q 彈魷魚，便宜大碗，滿載古早味。</p>
+            </div>
+            <div class="quantity-control">
+              <span>選擇數量</span>
+              <div class="stepper">
+                <button class="btn-step" data-action="minus" data-item="squid">-</button>
+                <span id="count-squid" class="count">0</span>
+                <button class="btn-step" data-action="plus" data-item="squid">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="mutton_soup.png" alt="羊肉羹" class="menu-img">
+          <div class="menu-card-body">
+            <div>
+              <div class="card-header">
+                <span class="card-title">羊肉羹 <span class="card-tag">濃郁首選</span></span>
+                <span class="price">$85</span>
+              </div>
+              <p>鮮嫩羊肉佐獨門湯頭，香氣四溢，飽足感十足。</p>
+            </div>
+            <div class="quantity-control">
+              <span>選擇數量</span>
+              <div class="stepper">
+                <button class="btn-step" data-action="minus" data-item="mutton">-</button>
+                <span id="count-mutton" class="count">0</span>
+                <button class="btn-step" data-action="plus" data-item="mutton">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="dry_noodles.png" alt="乾麵" class="menu-img">
+          <div class="menu-card-body">
+            <div>
+              <div class="card-header">
+                <span class="card-title">乾麵 <span class="card-tag">銅板平價</span></span>
+                <span class="price">$50</span>
+              </div>
+              <p>特調醬汁拌入彈牙麵條，學生小資最愛的經典款。</p>
+            </div>
+            <div class="quantity-control">
+              <span>選擇數量</span>
+              <div class="stepper">
+                <button class="btn-step" data-action="minus" data-item="noodle">-</button>
+                <span id="count-noodle" class="count">0</span>
+                <button class="btn-step" data-action="plus" data-item="noodle">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="braised_dishes.png" alt="滷味" class="menu-img">
+          <div class="menu-card-body">
+            <div>
+              <div class="card-header">
+                <span class="card-title">滷味 <span class="card-tag">精選小菜</span></span>
+                <span class="price">$40</span>
+              </div>
+              <p>每日現滷入味小菜，搭配羹麵的完美組合。</p>
+            </div>
+            <div class="quantity-control">
+              <span>選擇數量</span>
+              <div class="stepper">
+                <button class="btn-step" data-action="minus" data-item="side">-</button>
+                <span id="count-side" class="count">0</span>
+                <button class="btn-step" data-action="plus" data-item="side">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 點餐試算卡 -->
+      <div class="calc-bar">
+        <div>
+          <div class="calc-title">🛒 點餐小幫手試算</div>
+          <div class="calc-info">
+            已選 <span id="total-items">0</span> 項餐點，預估總金額：$<span id="total-price">0</span> 元
+          </div>
+        </div>
+        <button id="copy-order-btn" class="btn btn-primary">📋 複製點餐清單</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 美食實拍集錦相簿 -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>📸 現場熱氣騰騰的美食視角</h2>
+        <p>實拍美味餐點與舒適內用環境（點擊可放大觀看）</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" onclick="openLightbox('storefront.png', '內用環境 (15席)')">
+          <img src="storefront.png" alt="店面內用">
+          <div class="gallery-caption">內用環境 (15席)</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('chef_cooking.png', '職人專注煮羹湯')">
+          <img src="chef_cooking.png" alt="老闆煮湯">
+          <div class="gallery-caption">職人專注煮羹湯</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('fresh_ingredients.png', '嚴選鮮美食材')">
+          <img src="fresh_ingredients.png" alt="新鮮食材">
+          <div class="gallery-caption">嚴選鮮美食材</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('squid_soup.png', '招牌魷魚羹')">
+          <img src="squid_soup.png" alt="招牌魷魚羹">
+          <div class="gallery-caption">招牌魷魚羹</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用餐規範區塊 -->
+  <section id="notice" class="notice-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>📋 用餐規範與預約須知</h2>
+        <p>請詳閱座位與預約相關規則，避免現場久候或撲空</p>
+      </div>
+      <div class="notice-grid">
+        <div class="notice-card">
+          <h3 class="notice-title-green">📅 平日訂位機制</h3>
+          <p>開放平日電話預約訂位，歡迎提早撥打電話確認位置。</p>
+          <a href="tel:0903371612" class="phone-link">預約專線：0903371612 ➔</a>
+        </div>
+        <div class="notice-card">
+          <h3 class="notice-title-amber">👥 週末用餐機制</h3>
+          <p>週末僅提供<strong>現場候位</strong>，不接受預約。室內座位數量為 <strong>15 席</strong>，建議離峰時段前來。</p>
+        </div>
+      </div>
+
+      <div class="alert-box">
+        <div class="alert-icon">⚠️</div>
+        <div>
+          <h4>營業時間特別提示</h4>
+          <p>
+            本店營業時間採「<strong>看老闆心情</strong>」制！前往前建議先撥打電話或追蹤 Instagram 官方帳號（@c8763owo）確認當日營運狀態。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 店家資訊區塊 -->
+  <section id="location" class="location-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>📍 店家資訊與交通指南</h2>
+        <p>點擊地址或電話可直接複製至剪貼簿</p>
+      </div>
+
+      <div class="info-card">
+        <div class="info-details">
+          <div>
+            <div class="clickable-info" id="copy-address">
+              <div class="info-label">店家地址 (點擊複製)</div>
+              <div class="info-val">台中市大里區益民路二段314號</div>
+            </div>
+
+            <div class="clickable-info" id="copy-phone">
+              <div class="info-label">聯絡電話 (點擊複製)</div>
+              <div class="info-val-primary">0903371612</div>
+            </div>
+
+            <div class="info-group">
+              <div class="info-label">官方 INSTAGRAM</div>
+              <div class="info-val-primary">@c8763owo</div>
+            </div>
+
+            <div class="info-group">
+              <div class="info-label">營業時間與座位</div>
+              <div class="info-val">看老闆心情（室內座位 15 席）</div>
+            </div>
+          </div>
+
+          <div class="transit-box">
+            🚗 <strong>交通提示：</strong>周邊無專屬停車場，建議顧客多利用大眾運輸工具前往。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 相簿放大 Modal -->
+  <div id="lightbox-modal" class="modal" onclick="closeLightbox()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <span class="modal-close" onclick="closeLightbox()">&times;</span>
+      <img id="lightbox-img" src="" alt="放大相片">
+      <div id="lightbox-title" class="modal-title"></div>
+    </div>
+  </div>
+
+  <!-- 頁尾 -->
+  <footer class="footer">
+    <p>© 小海魷魚羹 版權所有</p>
+    <p>便宜大碗・帥氣大氣・台中大里傳統美食</p>
+  </footer>
+
+  <!-- 行動端置底預約列 -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:0903371612" class="btn btn-primary" style="width: 100%;">📞 電話預約 (0903371612)</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
